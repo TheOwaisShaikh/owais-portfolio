@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Owais Shaikh — AI/ML Engineer</title>
+  <meta name="description" content="Owais Shaikh, Senior Full-Stack AI/ML Engineer and AI/ML Team Lead. Business AI automation, AI agent architectures, automated pipelines and full-stack systems." />
+  <meta name="theme-color" content="#000000" />
+  <meta property="og:title" content="Owais Shaikh — AI/ML Engineer" />
+  <meta property="og:description" content="Business AI automation, AI agent architectures, automated pipelines and full-stack systems." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23000'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23f5f5f7' stroke-width='6'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>
+    // Hide reveal-on-scroll content only when JS runs; show everything if the app fails to boot.
+    document.documentElement.classList.add("js");
+    setTimeout(function () { if (!window.__booted) document.documentElement.classList.remove("js"); }, 3000);
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammad Owais Shaikh",
+    "jobTitle": "Senior Full-Stack AI/ML Engineer & AI/ML Team Lead",
+    "worksFor": { "@type": "Organization", "name": "REMAP.ai" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK" },
+    "sameAs": ["https://www.linkedin.com/in/owais-shaikh-6433aa181/", "https://github.com/TheOwaisShaikh"],
+    "knowsAbout": ["AI agents", "AI automation", "Machine learning", "LLMs", "n8n", "Next.js", "AWS", "Azure"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="ambient" aria-hidden="true"><i></i><i></i><i></i></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="brand" aria-label="Owais Shaikh, home">Owais Shaikh</a>
+    <nav class="nav-links" aria-label="Sections">
+      <a href="#build">What I build</a>
+      <a href="#work">Work</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#experience">Experience</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="kbd-btn" id="open-palette" type="button" aria-label="Open command menu">
+        <span>Search</span><kbd class="mod-key">Ctrl</kbd><kbd>K</kbd>
+      </button>
+      <a href="#contact" class="btn btn-sm btn-primary">Let's talk</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">
+          <span class="status-dot"></span>
+          AI/ML Team Lead at REMAP.ai · Karachi, Pakistan
+        </p>
+        <h1 class="hero-title reveal">
+          I build AI systems
+          <span class="soft">businesses actually run on.</span>
+        </h1>
+        <p class="hero-sub reveal">
+          Senior full-stack AI/ML engineer with 6+ years of experience. I design business AI automation, agent architectures,
+          automated pipelines and the full-stack systems around them, with approvals, least-privilege access and spend caps built in from the start.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#build" class="btn btn-primary">What I build <span aria-hidden="true">→</span></a>
+          <a href="#" class="btn btn-glass" data-cv>Download CV</a>
+        </div>
+        <ul class="hero-proof reveal" aria-label="Highlights">
+          <li><strong>6+</strong> years in AI &amp; ML</li>
+          <li><strong>10</strong> AI/ML engineers I lead</li>
+          <li><strong>4h → 30s</strong> lead response time</li>
+        </ul>
+      </div>
+
+      <!-- AGENT CHAT -->
+      <div class="agent reveal" id="agent" aria-label="Chat with Owais's AI agent">
+        <div class="agent-head">
+          <div class="agent-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+          <span class="agent-title">Owais's AI agent</span>
+          <span class="agent-status" id="agent-status"><span class="status-dot"></span>Online</span>
+        </div>
+        <div class="agent-log" id="agent-log" role="log" aria-live="polite">
+          <div class="msg bot">
+            <p>Hi, I'm Owais's AI agent. Ask me what he builds, how he works or what's in his stack.</p>
+          </div>
+        </div>
+        <div class="agent-chips" id="agent-chips">
+          <button type="button" data-q="What does Owais build?">What does Owais build?</button>
+          <button type="button" data-q="How does he keep AI agents safe?">How are his agents kept safe?</button>
+          <button type="button" data-q="What's his ML experience?">His ML experience?</button>
+          <button type="button" data-q="How do I work with him?">How to work with him?</button>
+        </div>
+        <form class="agent-input" id="agent-form" autocomplete="off">
+          <label for="agent-q" class="sr-only">Ask a question</label>
+          <input id="agent-q" name="q" type="text" maxlength="500" placeholder="Ask anything about Owais's work…" />
+          <button type="submit" class="send" aria-label="Send">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- STACK MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee"></div>
+    </div>
+
+    <!-- WHAT I BUILD -->
+    <section class="section" id="build">
+      <div class="section-head reveal">
+        <p class="label">What I build</p>
+        <h2>Systems that run <em>the business.</em></h2>
+        <p class="lede">From the first workflow to the full platform. I design, build and run every layer, and I stay accountable for it in production.</p>
+      </div>
+      <div class="caps" id="capabilities"></div>
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="section" id="work">
+      <div class="section-head reveal">
+        <p class="label">Selected work</p>
+        <h2>Systems in <em>production.</em></h2>
+        <p class="lede">Agents, platforms and real-time systems used by real teams every day. Open any one for the full case study.</p>
+      </div>
+      <div class="filters reveal" id="filters" role="tablist" aria-label="Filter projects"></div>
+      <div class="projects" id="projects"></div>
+    </section>
+
+    <!-- IMPACT BENTO -->
+    <section class="section" id="impact">
+      <div class="section-head reveal">
+        <p class="label">Impact</p>
+        <h2>Results, <em>not buzzwords.</em></h2>
+        <p class="lede">Every number below comes from a system running in production.</p>
+      </div>
+      <div class="bento" id="bento"></div>
+    </section>
+
+    <!-- ARCHITECTURE -->
+    <section class="section" id="architecture">
+      <div class="section-head reveal">
+        <p class="label">Architecture</p>
+        <h2>How I architect <em>an AI agent.</em></h2>
+        <p class="lede">
+          The reference design behind my production agents. Signals come in from every channel, an LLM reasons over them behind a budget-capped gateway,
+          and nothing goes out without a human's approval. <span class="hint">Click any node.</span>
+        </p>
+      </div>
+
+      <div class="flow-card glass reveal">
+        <div class="flow-scroll">
+          <svg class="flow" id="flow" viewBox="0 0 1300 440" role="img" aria-label="Reference architecture of an AI agent">
+            <defs>
+              <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+                <feGaussianBlur stdDeviation="2.5" result="b" />
+                <feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge>
+              </filter>
+            </defs>
+
+            <!-- edges -->
+            <g class="edges">
+              <path id="e-in1" d="M150,62 C185,62 175,222 210,222" />
+              <path id="e-in2" d="M150,142 C185,142 175,222 210,222" />
+              <path id="e-in3" d="M150,222 L210,222" />
+              <path id="e-in4" d="M150,302 C185,302 175,222 210,222" />
+              <path id="e-in5" d="M150,382 C185,382 175,222 210,222" />
+              <path id="e-r-g" d="M360,222 L410,222" />
+              <path id="e-g-c" d="M560,222 L610,222" />
+              <path id="e-c-m" d="M685,257 L685,330" class="dashed" />
+              <path id="e-c-p" d="M760,222 L810,222" />
+              <path id="e-p-a" d="M960,222 L1000,222" />
+              <path id="e-a-o1" d="M1130,222 C1150,222 1150,132 1170,132" />
+              <path id="e-a-o2" d="M1130,222 L1170,222" />
+              <path id="e-a-o3" d="M1130,222 C1150,222 1150,312 1170,312" />
+            </g>
+
+            <!-- packets -->
+            <g class="packets" filter="url(#glow)">
+              <circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0s"><mpath href="#e-in1" /></animateMotion></circle>
+              <circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-0.5s"><mpath href="#e-in2" /></animateMotion></circle>
+              <circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-1.1s"><mpath href="#e-in3" /></animateMotion></circle>
+              <circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-0.3s"><mpath href="#e-in4" /></animateMotion></circle>
+              <circle r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite" begin="-1.6s"><mpath href="#e-in5" /></animateMotion></circle>
+              <circle r="3.5"><animateMotion dur="1.2s" repeatCount="indefinite" begin="-0.2s"><mpath href="#e-r-g" /></animateMotion></circle>
+              <circle r="3.5"><animateMotion dur="1.2s" repeatCount="indefinite" begin="-0.7s"><mpath href="#e-g-c" /></animateMotion></circle>
+              <circle r="3"><animateMotion dur="1.8s" repeatCount="indefinite" begin="0s" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear"><mpath href="#e-c-m" /></animateMotion></circle>
+              <circle r="3.5"><animateMotion dur="1.2s" repeatCount="indefinite" begin="-0.4s"><mpath href="#e-c-p" /></animateMotion></circle>
+              <circle r="3.5"><animateMotion dur="1.2s" repeatCount="indefinite" begin="-0.9s"><mpath href="#e-p-a" /></animateMotion></circle>
+              <circle r="3.5"><animateMotion dur="2s" repeatCount="indefinite" begin="-0.1s"><mpath href="#e-a-o1" /></animateMotion></circle>
+              <circle r="3.5"><animateMotion dur="2s" repeatCount="indefinite" begin="-0.8s"><mpath href="#e-a-o2" /></animateMotion></circle>
+              <circle r="3.5"><animateMotion dur="2s" repeatCount="indefinite" begin="-1.4s"><mpath href="#e-a-o3" /></animateMotion></circle>
+            </g>
+
+            <!-- nodes -->
+            <g class="nodes">
+              <g class="node input" data-node="email" tabindex="0" role="button" aria-label="Email"><rect x="10" y="40" width="140" height="44" rx="12" /><text x="80" y="67">Email</text></g>
+              <g class="node input" data-node="calendar" tabindex="0" role="button" aria-label="Calendar"><rect x="10" y="120" width="140" height="44" rx="12" /><text x="80" y="147">Calendar</text></g>
+              <g class="node input" data-node="chat" tabindex="0" role="button" aria-label="Chat apps"><rect x="10" y="200" width="140" height="44" rx="12" /><text x="80" y="227">Chat apps</text></g>
+              <g class="node input" data-node="meetings" tabindex="0" role="button" aria-label="Meetings and calls"><rect x="10" y="280" width="140" height="44" rx="12" /><text x="80" y="307">Meetings &amp; calls</text></g>
+              <g class="node input" data-node="crm" tabindex="0" role="button" aria-label="CRM and data"><rect x="10" y="360" width="140" height="44" rx="12" /><text x="80" y="387">CRM &amp; data</text></g>
+
+              <g class="node core" data-node="router" tabindex="0" role="button" aria-label="Orchestrator"><rect x="210" y="187" width="150" height="70" rx="14" /><text x="285" y="217">Orchestrator</text><text x="285" y="238" class="sub">n8n workflows</text></g>
+              <g class="node core" data-node="gateway" tabindex="0" role="button" aria-label="Model gateway"><rect x="410" y="187" width="150" height="70" rx="14" /><text x="485" y="217">Model gateway</text><text x="485" y="238" class="sub">spend caps</text></g>
+              <g class="node core hot" data-node="llm" tabindex="0" role="button" aria-label="LLM"><rect x="610" y="187" width="150" height="70" rx="14" /><text x="685" y="217">LLM</text><text x="685" y="238" class="sub">Claude · GPT</text></g>
+              <g class="node mem" data-node="memory" tabindex="0" role="button" aria-label="Memory"><rect x="610" y="330" width="150" height="56" rx="14" /><text x="685" y="355">Memory</text><text x="685" y="373" class="sub">vector store</text></g>
+              <g class="node core" data-node="priority" tabindex="0" role="button" aria-label="Decision engine"><rect x="810" y="187" width="150" height="70" rx="14" /><text x="885" y="217">Decision engine</text><text x="885" y="238" class="sub">score · prioritise</text></g>
+              <g class="node gate" data-node="approval" tabindex="0" role="button" aria-label="Human approval"><rect x="1000" y="187" width="130" height="70" rx="35" /><text x="1065" y="217">Human</text><text x="1065" y="238" class="sub">approval</text></g>
+
+              <g class="node output" data-node="drafts" tabindex="0" role="button" aria-label="Drafts"><rect x="1170" y="110" width="122" height="44" rx="12" /><text x="1231" y="137">Drafts</text></g>
+              <g class="node output" data-node="tasks" tabindex="0" role="button" aria-label="Tasks and updates"><rect x="1170" y="200" width="122" height="44" rx="12" /><text x="1231" y="227">Tasks &amp; updates</text></g>
+              <g class="node output" data-node="reports" tabindex="0" role="button" aria-label="Reports"><rect x="1170" y="290" width="122" height="44" rx="12" /><text x="1231" y="317">Reports</text></g>
+            </g>
+          </svg>
+        </div>
+        <div class="flow-info" id="flow-info" aria-live="polite">
+          <p class="flow-info-title">Orchestrator</p>
+          <p>Click a node to see what it does.</p>
+        </div>
+        <ul class="guards" aria-label="Safety features">
+          <li>Draft-only email</li>
+          <li>Read-only messaging</li>
+          <li>Human approval on every action</li>
+          <li>Prompt-injection screening</li>
+          <li>Emergency lock</li>
+          <li>Secrets in a vault</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PRINCIPLES -->
+    <section class="section" id="principles">
+      <div class="section-head reveal">
+        <p class="label">How I build</p>
+        <h2>Agents you can trust <em>with your business.</em></h2>
+      </div>
+      <div class="principles" id="principle-list"></div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="section-head reveal">
+        <p class="label">Experience</p>
+        <h2>6+ years, from ML models <em>to leading the team.</em></h2>
+      </div>
+      <ol class="timeline" id="timeline"></ol>
+    </section>
+
+    <!-- STACK -->
+    <section class="section" id="stack">
+      <div class="section-head reveal">
+        <p class="label">Stack</p>
+        <h2>The whole system, <em>end to end.</em></h2>
+        <p class="lede">I work at every layer, from the model to the server it runs on.</p>
+      </div>
+      <div class="layers" id="layers"></div>
+      <div class="extras reveal">
+        <div class="extra glass">
+          <p class="label">Leadership</p>
+          <p id="leadership"></p>
+        </div>
+        <div class="extra glass">
+          <p class="label">Live products</p>
+          <p id="products"></p>
+        </div>
+        <div class="extra glass">
+          <p class="label">Recognition</p>
+          <p id="award"></p>
+        </div>
+        <div class="extra glass">
+          <p class="label">Education</p>
+          <p id="education"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact-inner glass reveal">
+        <p class="label">Contact</p>
+        <h2>Got a process that should <em>run itself?</em></h2>
+        <p class="lede">Tell me what eats your team's week. I'll tell you what an agent can take off their plate, and what it shouldn't.</p>
+        <div class="contact-actions">
+          <a class="btn btn-primary btn-lg" id="email-btn" href="#">Email me</a>
+          <button type="button" class="btn btn-glass btn-lg" id="copy-email">Copy email</button>
+        </div>
+        <div class="socials" id="socials"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> Muhammad Owais Shaikh</span>
+    <span class="footer-links" id="footer-links"></span>
+    <span>Designed &amp; engineered in Karachi</span>
+  </footer>
+
+  <!-- CASE STUDY -->
+  <dialog class="case" id="case" aria-labelledby="case-title">
+    <div class="case-inner">
+      <button class="case-close" type="button" aria-label="Close case study" data-close>
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <div id="case-body"></div>
+    </div>
+  </dialog>
+
+  <!-- COMMAND PALETTE -->
+  <dialog class="palette" id="palette" aria-label="Command menu">
+    <div class="palette-inner">
+      <input id="palette-q" type="text" placeholder="Type a command or search…" aria-label="Search commands" autocomplete="off" />
+      <ul id="palette-list" role="listbox"></ul>
+      <p class="palette-foot"><kbd>↑</kbd><kbd>↓</kbd> navigate <kbd>↵</kbd> select <kbd>esc</kbd> close</p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>

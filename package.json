@@ -1,0 +1,17 @@
+{
+  "name": "owais-shaikh-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio of Muhammad Owais Shaikh, Senior Full-Stack AI/ML Engineer",
+  "scripts": {
+    "dev": "vercel dev",
+    "preview": "npx --yes serve . -l 3000"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.10.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

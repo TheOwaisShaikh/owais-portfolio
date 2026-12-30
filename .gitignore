@@ -1,0 +1,6 @@
+node_modules/
+.vercel/
+.env*
+# Local backups and tool settings, not part of the live site
+versions/
+.claude/
